@@ -22,7 +22,7 @@ export default function Home() {
     setProfile(null)
 
     try {
-  const response = await axios.post(import.meta.env.VITE_API, {
+  const response = await axios.post(`${import.meta.env.VITE_API}/api/scrape`, {
     username: username,
   });
 
